@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Runtime data
+data/inbox_photos/*
+data/processed/*
+data/output/*
+data/inventory/*
+data/logs/*
+
+!data/inbox_photos/.gitkeep
+!data/processed/.gitkeep
+!data/output/.gitkeep
+!data/inventory/.gitkeep
+!data/logs/.gitkeep
